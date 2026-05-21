@@ -108,7 +108,7 @@ export const projectsData = {
       id: "watchtogether",
       title: "Watch Together",
       subtitle: "Real-time synchronized theater & streaming platform",
-      description: "A premium real-time synchronized streaming platform built with TypeScript, React, and Firebase, allowing users to watch movies, anime, and live streams together with friends in perfect sub-100ms sync.",
+      description: "A premium real-time synchronized streaming platform built with TypeScript, React, and Firebase at watch-together7.vercel.app, allowing users to watch movies, anime, and live streams together in perfect sync.",
       longDescription: "Watch Together merges real-time Socket.io and WebRTC signaling with a sleek, premium dark cinema UI. Powered by Firebase for secure user authentication, room state-persistence, and live database synchronizations, it supports HLS streams, YouTube embeds, and peer screen-sharing with high-quality system audio.",
       tags: ["TypeScript", "React", "Firebase", "Tailwind CSS", "Socket.io", "WebRTC"],
       liveUrl: "https://watch-together7.vercel.app",
