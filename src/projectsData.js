@@ -105,20 +105,21 @@ export const projectsData = {
   ],
   vibeCoding: [
     {
-      id: "auroracanvas",
-      title: "AuroraCanvas",
-      subtitle: "AI-generative abstract landscape generator",
-      description: "An interactive, GPU-driven generative art sandbox producing beautiful fluid gradient tapestries mapped to procedural ambient soundtracks.",
-      longDescription: "AuroraCanvas merges modern motion design with user interactions. Visitors control procedural waves, light points, and audio synthesizers in real-time. Built with highly optimized requestAnimationFrame loops that yield flawless 60 FPS visual rendering.",
-      tags: ["HTML5 Canvas", "React", "Web Audio API", "GPU Shader Math", "CSS Glassmorphism"],
-      liveUrl: "#",
-      githubUrl: "https://github.com/parthdarji/aurora-canvas",
-      image: "auroracanvas",
+      id: "watchtogether",
+      title: "Watch Together",
+      subtitle: "Real-time synchronized theater & streaming platform",
+      description: "A premium real-time synchronized streaming platform built with TypeScript, React, and Firebase, allowing users to watch movies, anime, and live streams together with friends in perfect sub-100ms sync.",
+      longDescription: "Watch Together merges real-time Socket.io and WebRTC signaling with a sleek, premium dark cinema UI. Powered by Firebase for secure user authentication, room state-persistence, and live database synchronizations, it supports HLS streams, YouTube embeds, and peer screen-sharing with high-quality system audio.",
+      tags: ["TypeScript", "React", "Firebase", "Tailwind CSS", "Socket.io", "WebRTC"],
+      liveUrl: "https://watch-together7.vercel.app",
+      githubUrl: "",
+      image: "watchtogether",
       highlights: [
-        "GPU-optimized Canvas vector coordinate drawing engine",
-        "Procedural sound wave generation tuned to RGB values",
-        "Magnetic cursor fields causing ripples in background visual patterns",
-        "High-definition wallpaper export options"
+        "Sub-100ms real-time playback synchronization engine with drift auto-correction",
+        "Discord-style WebRTC live voice rooms and peer screen sharing with audio",
+        "Firebase-backed user profiles, watchlist storage, and secure authentication flow",
+        "TMDB and Jikan API integrations for real-time trending movies and anime catalog searches",
+        "Buttery-smooth cinematic dark UI with responsive chat panels and emoji reactions"
       ]
     },
     {

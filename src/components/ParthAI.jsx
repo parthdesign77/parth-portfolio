@@ -201,12 +201,12 @@ export default function ParthAI() {
         ]
       },
       {
-        id: "auroracanvas",
-        keywords: ["auroracanvas", "aurora", "canvas", "abstract", "generator", "fluid gradient"],
-        phrases: ["what is auroracanvas", "tell me about auroracanvas", "procedural art", "gradient generator", "auroracanvas highlights"],
-        text: "**AuroraCanvas** is an interactive, GPU-driven generative art landscape sandbox. Built with highly optimized requestAnimationFrame loops that yield flawless 60 FPS visual rendering, it allows visitors to control procedural waves, RGB light points, magnetic cursor ripple fields, and ambient music generators.",
+        id: "watchtogether",
+        keywords: ["watchtogether", "watch together", "streaming", "video sharing", "room", "sync", "cinema", "screenshare", "voice chat", "typescript", "firebase"],
+        phrases: ["what is watch together", "tell me about watch together", "watch together details", "watch together highlights", "screenshare app"],
+        text: "**Watch Together** is a premium, real-time synchronized streaming theater built using **TypeScript, React, and Firebase**. It allows users to watch movies, anime, and live screenshares together with friends in perfect sub-100ms sync, complete with a Firebase-backed user presence and secure authentication system.",
         actions: [
-          { label: "Explore AuroraCanvas on Page", type: "scroll-projects-vibe" }
+          { label: "Explore Watch Together on Page", type: "scroll-projects-vibe" }
         ]
       },
       {
@@ -303,8 +303,7 @@ export default function ParthAI() {
       mailflow: "mailflow",
       connectrtc: "connectrtc",
       saasboard: "saasboard",
-      commerceflow: "commerceflow",
-      auroracanvas: "auroracanvas",
+      watchtogether: "watchtogether",
       beatsynth: "beatsynth",
       gravitysim: "gravitysim",
       codeflow: "codeflow"
